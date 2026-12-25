@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Local Loopback Bridge Server (127.0.0.1) for meGen Studio <-> meMotion.
+Local Loopback Bridge Server (127.0.0.1) for megen-skill <-> meAnima Studio.
 
 Stdlib-only HTTP + Server-Sent Events (SSE) server:
   - Binds strictly to 127.0.0.1 (never 0.0.0.0)

@@ -1,6 +1,6 @@
 # 3D Cel-Shaded Actor & Audio-First Cutscene Pipeline
 
-Clean-room specification for producing stylized zero-Blender 3D storytelling shorts (`9:16` TikTok/Reels or `16:9` cinema) using procedural `Three.js` geometry, pluggable Thai voiceover TTS, deterministic frame stepping, and bidirectional sync with a visual studio UI (`meAnima` (`meMotion`)).
+Clean-room specification for producing stylized zero-Blender 3D storytelling shorts (`9:16` TikTok/Reels or `16:9` cinema) using procedural `Three.js` geometry, pluggable Thai voiceover TTS, deterministic frame stepping, and bidirectional sync with a visual studio UI (`meAnima`).
 
 ---
 
@@ -26,7 +26,7 @@ Split generation into three reviewable stages instead of one fragile prompt:
 
 ## 3. Shared SSOT Contract (`project.json` v1)
 
-Both `megen-skill` scripts and the `meAnima` (`meMotion`) Studio UI read/write the same `project.json`:
+Both `megen-skill` scripts and the `meAnima` Studio UI read/write the same `project.json`:
 
 - **Override Preservation (`cameraLockedByUser`):** When the human director orbits the viewport and clicks **Save Camera to Shot**, the UI sets `cameraLockedByUser: true`. Subsequent AI script updates **must preserve** locked `camera` transforms instead of overwriting them.
 - **Audio-First Timeline:** After `<skill_dir>/scripts/tts_bridge.py` runs, each shot receives `durationSec` (`durationSource: "audio"`), `voice.audioFile`, and `voice.envelopeFile` (`24fps` array of normalized `0.0–1.0` RMS values for lip-sync).

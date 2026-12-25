@@ -34,7 +34,7 @@ python scripts/studio_server.py --init-demo ./my-episode
 python scripts/studio_server.py --project-dir ./my-episode --port 4173
 ```
 
-Pass `--static-dir <path-to-meMotion/dist>` to serve the full UI & `?render=1` directly from the loopback bridge (zero Vite dependency).
+Pass `--static-dir <path-to-meAnima/dist>` to serve the full UI & `?render=1` directly from the loopback bridge (zero Vite dependency).
 
 ### MCP Configuration (Claude Desktop / Cursor / Codex)
 

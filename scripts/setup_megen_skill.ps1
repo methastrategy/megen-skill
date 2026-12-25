@@ -27,4 +27,4 @@ Write-Host ""
 Write-Host "Setup complete! Start meAnima Studio with:" -ForegroundColor Green
 Write-Host "  python `"$PSScriptRoot\studio_server.py`" --init-demo .\my-episode"
 Write-Host "  python `"$PSScriptRoot\studio_server.py`" --project-dir .\my-episode --port 4173"
-Write-Host "Or from the meMotion repo: npm run studio:live"
+Write-Host "Or from the meAnima repo: npm run studio:live"

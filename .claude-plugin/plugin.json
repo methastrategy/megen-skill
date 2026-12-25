@@ -1,0 +1,11 @@
+{
+  "name": "megen-skill",
+  "version": "1.0.0",
+  "description": "Autonomous AI media director and deterministic code-driven 3D WebGL & DSP motion graphics studio for AI coding agents.",
+  "author": {
+    "name": "Metha Tripraphankit",
+    "url": "https://github.com/methastrategy"
+  },
+  "repository": "https://github.com/methastrategy/megen-skill",
+  "license": "MIT"
+}

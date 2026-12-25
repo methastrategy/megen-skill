@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+out/
+dist/
+*.mp4
+*.log
+*.bak
+.DS_Store
+Thumbs.db
